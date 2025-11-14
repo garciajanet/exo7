@@ -33,3 +33,6 @@ htmlcov/
 
 # Hugging Face cache (set HF_HOME outside repo when possible)
 .cache/huggingface/
+
+.KOI.csv
+EOFKOI.csv
